@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="24시간 운영되는 안전하고 따뜻한 AI 심리상담 서비스. 익명으로 무료 상담을 받을 수 있습니다.">
+    <meta name="keywords" content="심리상담, AI상담, 24시간상담, 익명상담, 무료상담">
+    <title>24시간 AI 심리상담 - 언제나 당신 곁에</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in">24시간 언제나,<br>당신 곁에 있습니다</h1>
+                <p class="hero-subtitle animate-fade-in-delay">안전하고 따뜻한 AI 심리상담</p>
+                <button class="cta-button animate-fade-in-delay-2" onclick="scrollToChat()">
+                    <span>지금 대화 시작하기</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="hero-illustration">
+                <div class="floating-card card-1">💜</div>
+                <div class="floating-card card-2">🌙</div>
+                <div class="floating-card card-3">✨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">왜 저희를 선택해야 할까요?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon clock-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">24/7 운영</h3>
+                    <p class="feature-description">새벽이든 낮이든, 언제든지 당신의 이야기를 들을 준비가 되어 있습니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon lock-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="11" width="14" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 11V7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7V11" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">익명 보장</h3>
+                    <p class="feature-description">개인정보 없이 안전하게 대화할 수 있습니다. 누구에게도 알려지지 않습니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon heart-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20.84 4.61C20.3292 4.09902 19.7228 3.69365 19.0554 3.41708C18.3879 3.14052 17.6725 2.99817 16.95 2.99817C16.2275 2.99817 15.5121 3.14052 14.8446 3.41708C14.1772 3.69365 13.5708 4.09902 13.06 4.61L12 5.67L10.94 4.61C9.9083 3.57831 8.50903 2.99871 7.05 2.99871C5.59096 2.99871 4.19169 3.57831 3.16 4.61C2.1283 5.64169 1.54871 7.04097 1.54871 8.5C1.54871 9.95903 2.1283 11.3583 3.16 12.39L4.22 13.45L12 21.23L19.78 13.45L20.84 12.39C21.351 11.8792 21.7563 11.2728 22.0329 10.6054C22.3095 9.93789 22.4518 9.22248 22.4518 8.5C22.4518 7.77752 22.3095 7.06211 22.0329 6.39464C21.7563 5.72718 21.351 5.12075 20.84 4.61Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">무료 상담</h3>
+                    <p class="feature-description">부담 없이 자유롭게 대화하세요. 모든 서비스는 완전히 무료입니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon message-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0035 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">즉시 응답</h3>
+                    <p class="feature-description">기다릴 필요 없이 바로 대화를 시작할 수 있습니다. 즉각적인 응답을 받으세요.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Interface Section -->
+    <section id="chat" class="chat-section">
+        <div class="container">
+            <h2 class="section-title">대화를 시작해보세요</h2>
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="chat-status">
+                        <div class="status-indicator"></div>
+                        <span>AI 상담사 접속 중</span>
+                    </div>
+                    <button class="clear-chat-btn" onclick="clearChat()" title="대화 기록 삭제">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Messages will be inserted here -->
+                </div>
+                <div class="chat-input-container">
+                    <input 
+                        type="text" 
+                        id="messageInput" 
+                        class="chat-input" 
+                        placeholder="마음 편하게 말씀해주세요..."
+                        autocomplete="off"
+                    >
+                    <button class="send-button" id="sendButton" onclick="sendMessage()">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 8L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+        <div class="container">
+            <h2 class="section-title">이용 방법</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">대화 시작</h3>
+                    <p class="step-description">위의 채팅창에 당신의 이야기를 입력해주세요. 어떤 이야기든 환영합니다.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">고민 나누기</h3>
+                    <p class="step-description">편안하게 당신의 감정과 생각을 표현하세요. 판단하지 않고 경청합니다.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">위로와 조언 받기</h3>
+                    <p class="step-description">AI가 따뜻한 위로와 함께 도움이 되는 조언을 드립니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Notice Section -->
+    <section id="safety" class="safety-section">
+        <div class="container">
+            <div class="safety-notice">
+                <div class="notice-icon">⚠️</div>
+                <h2 class="notice-title">위기 상황 안내</h2>
+                <p class="notice-description">
+                    지금 매우 힘든 상황이거나 위기에 처해 계신다면, 즉시 전문 상담사의 도움을 받으시기 바랍니다.
+                </p>
+                <div class="emergency-contacts">
+                    <div class="contact-item">
+                        <strong>응급전화:</strong> <a href="tel:1577-0199">1577-0199</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>자살예방 상담전화:</strong> <a href="tel:1393">1393</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>정신건강 위기상담:</strong> <a href="tel:1577-0199">1577-0199</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>청소년 전화:</strong> <a href="tel:1388">1388</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="disclaimer">
+                <h3 class="disclaimer-title">면책조항</h3>
+                <p class="disclaimer-text">
+                    본 AI 상담 서비스는 전문 의료 상담이나 치료를 대체할 수 없습니다. 
+                    심각한 정신 건강 문제나 위기 상황에서는 반드시 전문 상담사나 의료진의 도움을 받으시기 바랍니다. 
+                    본 서비스는 일상적인 고민 상담과 감정적 지원을 목적으로 하며, 의학적 진단이나 치료 권고를 제공하지 않습니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#" class="footer-link">개인정보처리방침</a>
+                    <span class="separator">|</span>
+                    <a href="#" class="footer-link">이용약관</a>
+                </div>
+                <p class="copyright">
+                    © 2026 24시간 AI 심리상담. All rights reserved.
+                </p>
+                <p class="footer-note">
+                    본 서비스는 대화 내용을 서버에 저장하지 않으며, 브라우저에만 임시 저장됩니다.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
